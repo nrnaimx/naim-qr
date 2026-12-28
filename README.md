@@ -69,4 +69,4 @@ React · TypeScript · Tailwind CSS · Canvas · Vite
 
 ---
 
-Built by [Naim Rahman](https://nrnaim.com) · [GitHub @nrnaimx](https://github.com/nrnaimx)
+Made by [Naim Rahman](https://www.nrnaim.com) · [GitHub @nrnaimx](https://github.com/nrnaimx)
